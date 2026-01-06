@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(if exist node_modules rmdir /s /q node_modules)",
+      "Bash(if exist package-lock.json del package-lock.json)",
+      "Bash(npm install:*)",
+      "Bash(cat:*)",
+      "Bash(node -e:*)",
+      "Bash(findstr:*)",
+      "Bash(npm run build:electron:*)",
+      "Bash(npx electron .)",
+      "Bash(npm run dev:*)",
+      "Bash(npx electron --version)",
+      "Bash(grep:*)",
+      "Bash(echo:*)",
+      "Bash(ELECTRON_RUN_AS_NODE= npm run dev)",
+      "Bash(node_modules/.bin/electron.cmd:*)",
+      "Bash(npx vite:*)",
+      "Bash(ELECTRON_RUN_AS_NODE= npx electron:*)",
+      "Bash(netstat:*)",
+      "Bash(taskkill:*)",
+      "Bash(tasklist:*)",
+      "Bash(powershell:*)",
+      "Bash(npm run electron:dev:*)",
+      "Bash(npx esbuild:*)",
+      "Bash($env:VITE_DEV_SERVER_URL='http://localhost:5174/')",
+      "Bash(set VITE_DEV_SERVER_URL=http://localhost:5174/)",
+      "Bash(cmd /c \"set VITE_DEV_SERVER_URL=http://localhost:5174/ && npx electron .\")",
+      "Bash(VITE_DEV_SERVER_URL=http://localhost:5174/ npx electron:*)",
+      "Bash(npm run:*)",
+      "Bash(timeout:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
