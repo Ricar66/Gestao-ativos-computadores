@@ -1,191 +1,213 @@
-# Sistema de Gestão de Ativos de TI
+<p align="center">
+  <img src="https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white" alt="Electron"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="TailwindCSS"/>
+  <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
+</p>
 
-Sistema **100% offline** para gestão de ativos de TI (notebooks, desktops, etc.) e vínculo com colaboradores.
+<h1 align="center">Sistema de Gestao de Ativos de TI</h1>
 
-## Características
+<p align="center">
+  <strong>Sistema desktop completo para gerenciamento de ativos de TI</strong><br>
+  Controle de notebooks, desktops, monitores, celulares e muito mais!
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/version-1.0.0-green?style=flat-square" alt="Version"/>
+  <img src="https://img.shields.io/badge/license-MIT-blue?style=flat-square" alt="License"/>
+  <img src="https://img.shields.io/badge/platform-Windows-lightgrey?style=flat-square" alt="Platform"/>
+</p>
+
+---
+
+## Sobre o Projeto
+
+Sistema **100% offline** desenvolvido com Electron + React + TypeScript para gestao completa de ativos de TI. Ideal para empresas que precisam controlar equipamentos, vincular com colaboradores, gerar termos de responsabilidade e realizar inventario fisico.
+
+### Destaques
 
 - **100% Offline** - Funciona sem internet, dados armazenados localmente
-- **Banco SQLite** - Leve, rápido e confiável
-- **Interface Moderna** - React + Tailwind CSS com visual profissional
-- **Gráficos e Dashboards** - Visualização de dados com Recharts
-- **Gestão Completa** - Ativos, colaboradores, movimentações, termos
-- **Importação CSV** - Importe dados do SharePoint
-- **Exportação Excel** - Relatórios em formato XLSX
-- **Backup/Restore** - Proteção dos dados
-- **Geração de PDF** - Termos de responsabilidade
+- **Banco SQLite** - Leve, rapido e confiavel
+- **Interface Moderna** - Design profissional com tema personalizado
+- **Graficos Interativos** - Dashboards com visualizacoes em tempo real
+- **Importacao/Exportacao** - CSV, Excel e PDF
 
-## Stack Tecnológico
+---
 
-| Tecnologia | Versão | Propósito |
+## Funcionalidades
+
+### Gestao de Ativos
+- Cadastro completo de equipamentos
+- Controle de numero de serie e patrimonio
+- Rastreamento de status (estoque, em uso, manutencao, baixado)
+- Historico completo de movimentacoes
+- Deteccao automatica de duplicidades
+
+### Gestao de Colaboradores
+- Cadastro com CPF, cargo, departamento
+- Vinculacao com filiais
+- Visualizacao de ativos alocados
+
+### Movimentacoes
+- Registro de entregas, devolucoes e trocas
+- Controle de emprestimos temporarios
+- Timeline completa por ativo
+
+### Termos de Responsabilidade
+- Geracao automatica de PDF
+- Controle de assinaturas
+- Upload de termos assinados
+
+### Inventario
+- Conferencia fisica com barra de progresso
+- Lista de ativos pendentes por filial
+- Reinicio de inventario
+
+### Relatorios e Dashboards
+- Dashboard com estatisticas gerais
+- Graficos por tipo, status, marca e filial
+- Exportacao para Excel
+- Analise por ano de fabricacao
+
+### Importacao de Dados
+- Importacao via CSV/Excel
+- Mapeamento flexivel de colunas
+- Preview antes de importar
+
+---
+
+## Stack Tecnologico
+
+| Tecnologia | Versao | Proposito |
 |------------|--------|-----------|
-| Electron | 28+ | Aplicação Desktop |
-| React | 18 | Interface do usuário |
-| TypeScript | 5.3 | Tipagem estática |
+| Electron | 28+ | Aplicacao Desktop |
+| React | 18 | Interface do usuario |
+| TypeScript | 5.3 | Tipagem estatica |
 | Vite | 5 | Build tool |
-| Tailwind CSS | 3.4 | Estilização |
-| SQLite | - | Banco de dados local |
-| better-sqlite3 | 9+ | Driver SQLite para Node |
-| Recharts | 2.10 | Gráficos |
-| pdf-lib | 1.17 | Geração de PDF |
-| xlsx | 0.18 | Exportação Excel |
+| Tailwind CSS | 3.4 | Estilizacao |
+| SQLite (sql.js) | - | Banco de dados local |
+| Recharts | 2.10 | Graficos |
+| TanStack Table | 8 | Tabelas avancadas |
+| React Query | 5 | Gerenciamento de estado |
+| pdf-lib | 1.17 | Geracao de PDF |
+| xlsx | 0.18 | Exportacao Excel |
 
-## Pré-requisitos
+---
+
+## Instalacao
+
+### Pre-requisitos
 
 - **Node.js** 18+ (recomendado: 20 LTS)
 - **npm** 9+
-- **Visual Studio Build Tools** (Windows) - para compilar better-sqlite3
-- **Python** 3.x (necessário para node-gyp)
 
-### Instalando dependências de build no Windows
-
-```powershell
-# Opção 1: Via npm (recomendado)
-npm install --global windows-build-tools
-
-# Opção 2: Manualmente
-# Instale o Visual Studio Build Tools: https://visualstudio.microsoft.com/visual-cpp-build-tools/
-# Marque "Desenvolvimento para desktop com C++"
-```
-
-## Instalação
+### Passos
 
 ```bash
-# Clone ou extraia o projeto
-cd "c:/projetos/gestão de ativos de TI"
+# Clone o repositorio
+git clone https://github.com/Ricar66/Gestao-ativos-computadores.git
 
-# Instale as dependências
+# Entre na pasta
+cd Gestao-ativos-computadores
+
+# Instale as dependencias
 npm install
 
-# Se houver erro com better-sqlite3, rode:
-npm rebuild better-sqlite3
+# Execute em modo desenvolvimento
+npm run dev
 ```
 
-## Executando em Desenvolvimento
+---
+
+## Scripts Disponiveis
 
 ```bash
-# Inicia o Vite + Electron em modo dev
-npm run electron:dev
+# Desenvolvimento
+npm run dev              # Inicia Vite + Electron em modo dev
+
+# Build
+npm run build            # Build de producao
+npm run build:win        # Build para Windows (.exe)
+npm run build:mac        # Build para macOS (.dmg)
+npm run build:linux      # Build para Linux (.AppImage)
+
+# Electron
+npm run electron:dev     # Modo desenvolvimento Electron
+npm run electron:build   # Build completo + empacotamento
 ```
 
-O aplicativo abrirá automaticamente. As alterações no código serão recarregadas em tempo real.
-
-## Build para Produção
-
-```bash
-# Build completo + empacotamento
-npm run electron:build
-
-# O instalador será gerado em: release/
-```
-
-### Saídas do Build
-
-- `release/Gestão de Ativos TI Setup X.X.X.exe` - Instalador NSIS
-- `release/Gestão de Ativos TI X.X.X.exe` - Versão portátil
+---
 
 ## Estrutura do Projeto
 
 ```
-gestão de ativos de TI/
-├── electron/               # Código do processo principal Electron
+gestao-ativos-ti/
+├── electron/               # Processo principal Electron
 │   ├── main.ts            # Entry point Electron
 │   ├── preload.ts         # Bridge para o renderer
-│   ├── database.ts        # Inicialização do SQLite
+│   ├── database.ts        # Inicializacao do SQLite
 │   └── ipc-handlers.ts    # Handlers de IPC (API)
-├── src/                   # Código do frontend React
+├── src/                   # Frontend React
 │   ├── components/        # Componentes React
-│   │   ├── forms/         # Formulários
+│   │   ├── forms/         # Formularios
 │   │   └── ui/            # Componentes de UI
 │   ├── hooks/             # React hooks (useApi, etc.)
-│   ├── pages/             # Páginas da aplicação
+│   ├── pages/             # Paginas da aplicacao
 │   ├── types/             # Tipos TypeScript
-│   ├── utils/             # Funções utilitárias
+│   ├── utils/             # Funcoes utilitarias
 │   ├── App.tsx            # Componente raiz
-│   ├── main.tsx           # Entry point React
-│   └── index.css          # Estilos globais
-├── resources/             # Recursos (ícones, etc.)
+│   └── main.tsx           # Entry point React
 ├── data/                  # Banco de dados (gerado)
 ├── attachments/           # Anexos de arquivos
 ├── backups/               # Backups do sistema
-└── release/               # Build de produção
+└── release/               # Build de producao
 ```
 
-## Funcionalidades
+---
 
-### Dashboard
-- Cards com estatísticas principais
-- Gráficos interativos (pizza, barras)
-- Alertas e pendências
-- Movimentações recentes
+## Formato do CSV para Importacao
 
-### Ativos
-- Cadastro completo (tipo, marca, modelo, série, patrimônio)
-- Status: Em Estoque, Em Uso, Manutenção, Baixado
-- Filtros avançados
-- Exportação Excel/CSV
-
-### Colaboradores
-- Dados pessoais e funcionais
-- Vinculação com filial e centro de custo
-- Histórico de ativos
-
-### Movimentações
-- Entrega, Devolução, Troca
-- Manutenção e Retorno
-- Baixa/Descarte
-- Timeline completa
-
-### Termos de Responsabilidade
-- Templates customizáveis
-- Geração automática de PDF
-- Controle de assinaturas
-- Status: Pendente, Assinado, Recusado
-
-### Inventário
-- Conferência por código de barras/serial
-- Marcação de conferido
-- Relatório de progresso por filial
-
-### Importação CSV
-- Formato SharePoint (separador `;`, encoding Latin1)
-- Preview antes de importar
-- Detecção de duplicidades
-- Log detalhado
-
-### Backup/Restore
-- Backup completo (banco + anexos)
-- Formato ZIP
-- Restauração com confirmação
-
-## Formato do CSV para Importação
-
-O sistema espera um CSV com as seguintes características:
-- **Separador:** `;` (ponto e vírgula)
-- **Encoding:** Latin1/CP1252 (padrão do SharePoint)
+O sistema aceita CSV com as seguintes caracteristicas:
+- **Separador:** `;` (ponto e virgula)
+- **Encoding:** Latin1/CP1252 ou UTF-8
 
 ### Colunas esperadas:
 
-| Coluna | Obrigatório | Descrição |
+| Coluna | Obrigatorio | Descricao |
 |--------|-------------|-----------|
 | NOME | Sim | Nome do colaborador |
 | CPF | Sim | CPF do colaborador |
-| CARGO | Não | Cargo do colaborador |
-| FILIAL | Não | Código da filial |
-| DESCRICAO FILIAL | Não | Nome da filial |
-| CC | Não | Código do centro de custo |
-| DESCRICAO CC | Não | Nome do centro de custo |
-| TIPO | Sim | Tipo do ativo (Notebook, Desktop, etc) |
-| MARCA | Não | Marca do ativo |
-| MODELO | Não | Modelo do ativo |
-| NÚMERO DE SÉRIE | Não | Número de série (único) |
-| PATRIMONIO | Não | Número do patrimônio (único) |
-| ACESSÓRIOS | Não | Lista de acessórios |
-| ANO | Não | Ano de fabricação |
-| TERMO ASSINADO | Não | SIM/NÃO |
+| CARGO | Nao | Cargo do colaborador |
+| FILIAL | Nao | Codigo da filial |
+| DESCRICAO FILIAL | Nao | Nome da filial |
+| TIPO | Sim | Tipo do ativo |
+| MARCA | Nao | Marca do ativo |
+| MODELO | Nao | Modelo do ativo |
+| NUMERO DE SERIE | Nao | Numero de serie |
+| PATRIMONIO | Nao | Numero do patrimonio |
+| ANO | Nao | Ano de fabricacao |
+
+---
+
+## Paleta de Cores
+
+O sistema utiliza a paleta de cores John Deere:
+
+| Cor | Hex | Uso |
+|-----|-----|-----|
+| Verde JD | `#367C2B` | Cor primaria |
+| Amarelo JD | `#FFDE00` | Warnings/Alertas |
+| Fairway | `#5A7A3F` | Secundaria |
+| Putting Green | `#9BB36B` | Destaques claros |
+| Harvest Time | `#C6990B` | Acoes |
+| Deep Rough | `#385312` | Textos escuros |
+
+---
 
 ## Locais dos Dados
 
-No Windows, os dados são armazenados em:
+No Windows, os dados sao armazenados em:
 
 ```
 C:\Users\[USUARIO]\AppData\Roaming\gestao-ativos-ti\
@@ -196,9 +218,11 @@ C:\Users\[USUARIO]\AppData\Roaming\gestao-ativos-ti\
 └── templates/              # PDFs gerados
 ```
 
-## Solução de Problemas
+---
 
-### Erro ao instalar dependências
+## Solucao de Problemas
+
+### Erro ao instalar dependencias
 
 ```bash
 # Limpar cache
@@ -211,32 +235,48 @@ rm -rf node_modules package-lock.json
 npm install
 ```
 
-### Erro com better-sqlite3
-
-```bash
-# Rebuildar para Electron
-npm rebuild better-sqlite3 --runtime=electron --target=28.0.0 --dist-url=https://electronjs.org/headers
-```
-
 ### Banco de dados corrompido
 
 1. Feche o aplicativo
-2. Restaure um backup anterior via menu Configurações > Backup
-3. Ou delete o arquivo `.db` e reinicie (perderá os dados)
-
-## Próximas Versões (Roadmap)
-
-- [ ] Sincronização com SharePoint
-- [ ] Integração com Active Directory
-- [ ] Leitor de código de barras
-- [ ] Notificações de vencimento de garantia
-- [ ] Relatórios PDF avançados
-- [ ] Multi-idioma
-
-## Licença
-
-MIT License - Livre para uso e modificação.
+2. Restaure um backup anterior via menu Configuracoes > Backup
+3. Ou delete o arquivo `.db` e reinicie (perdera os dados)
 
 ---
 
-Desenvolvido com Electron + React + TypeScript
+## Roadmap
+
+- [ ] Sincronizacao com SharePoint
+- [ ] Integracao com Active Directory
+- [ ] Leitor de codigo de barras
+- [ ] Notificacoes de vencimento de garantia
+- [ ] Relatorios PDF avancados
+- [ ] Multi-idioma
+
+---
+
+## Contribuicao
+
+1. Faca um fork do projeto
+2. Crie uma branch para sua feature (`git checkout -b feature/nova-feature`)
+3. Commit suas mudancas (`git commit -m 'Adiciona nova feature'`)
+4. Push para a branch (`git push origin feature/nova-feature`)
+5. Abra um Pull Request
+
+---
+
+## Licenca
+
+Este projeto esta sob a licenca MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
+
+---
+
+## Autor
+
+Desenvolvido por **Ricardo**
+
+---
+
+<p align="center">
+  <strong>Sistema de Gestao de Ativos de TI</strong><br>
+  Controle total dos seus equipamentos
+</p>
